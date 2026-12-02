@@ -29,13 +29,13 @@ repos:
         args: [--ignore-words-list=protols]
 
   - repo: https://github.com/zizmorcore/zizmor-pre-commit
-    rev: v1.33.0
+    rev: v1.33.1
     hooks:
       - id: zizmor
         args: [--no-progress, --fix=all]
 
   - repo: https://github.com/oxc-project/mirrors-oxfmt
-    rev: v0.79.0
+    rev: v0.81.0
     hooks:
       - id: oxfmt
         types_or: [json, markdown, toml, yaml] # https://github.com/oxc-project/mirrors-oxfmt/issues/8
@@ -53,8 +53,7 @@ repos:
         name: shfmt
         entry: shfmt --indent=4 --write --keep-padding
         language: golang
-        language_version: "1.26"
-        additional_dependencies: [mvdan.cc/sh/v3/cmd/shfmt@v3.14.1]
+        additional_dependencies: [mvdan.cc/sh/v3/cmd/shfmt@v3.15.0]
         types: [shell]
 
   - repo: meta
