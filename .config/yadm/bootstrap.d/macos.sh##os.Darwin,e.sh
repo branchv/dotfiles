@@ -36,7 +36,7 @@ if [ "${YADM_CLASS:?}" = "Home" ]; then
         "$(dock_app /Applications/Spotify.app)" \
         "$(dock_app /Applications/Google\ Chrome.app)" \
         "$(dock_app /Applications/Zed.app)" \
-        "$(dock_app /Applications/Ghostty.app)" \
+        "$(dock_app /Applications/Rex.app)" \
         "$(dock_app /System/Applications/System\ Settings.app)"
     defaults write com.apple.dock persistent-others -array \
         "$(dock_folder ~/Documents 1 1 3)" \
