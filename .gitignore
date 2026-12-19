@@ -3,6 +3,7 @@
 !/.config/
 /.config/configstore/
 /.config/fish/fish_variables
+/.config/fish/fisher_records
 /.config/gcloud/
 /.config/homebrew/Brewfile
 /.config/op/
